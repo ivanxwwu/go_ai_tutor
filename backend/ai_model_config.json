@@ -1,0 +1,17 @@
+{
+  "active_model": 3,
+  "models": {
+    "1": {
+      "provider": "intern",
+      "name": "书生·思客"
+    },
+    "2": {
+      "provider": "deepseek",
+      "name": "DeepSeek"
+    },
+    "3": {
+      "provider": "katago",
+      "name": "KataGo 本地引擎"
+    }
+  }
+}

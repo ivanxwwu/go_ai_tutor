@@ -1,0 +1,129 @@
+2026-05-18 20:35:11+0800: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 500
+numSearchThreads = 6
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-05-18 20:35:11+0800: GTP Engine starting...
+2026-05-18 20:35:11+0800: KataGo v1.16.4
+2026-05-18 20:35:11+0800: Using TrompTaylor rules initially, unless GTP/GUI overrides this
+2026-05-18 20:35:11+0800: Using 6 CPU thread(s) for search
+2026-05-18 20:35:11+0800: nnRandSeed0 = 13841027615213207994
+2026-05-18 20:35:11+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-18 20:35:11+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-18 20:35:12+0800: Loaded neural net with nnXLen 19 nnYLen 19
+2026-05-18 20:35:12+0800: Initializing board with boardXSize 19 boardYSize 19
+2026-05-18 20:35:12+0800: Loaded config /opt/homebrew/opt/katago/share/katago/configs/gtp_example.cfg
+2026-05-18 20:35:12+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-18 20:35:12+0800: Model name: g170-b40c256x2-s5095420928-d1229425124
+2026-05-18 20:35:12+0800: GTP ready, beginning main protocol loop
+2026-05-18 20:35:12+0800: Controller: boardsize 19
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: clear_board
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: kata-set-rules chinese
+2026-05-18 20:35:12+0800: Changed rules to Chinese
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: komi 7.5
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: kata-set-param maxVisits 80
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B Q4
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W D16
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B Q16
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W D4
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B F3
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W R3
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B Q3
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W R4
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B R6
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W S6
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B R5
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W S5
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B R2
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W S2
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B Q2
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play W R7
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: play B Q7
+2026-05-18 20:35:12+0800: = 
+2026-05-18 20:35:12+0800: Controller: genmove W
+2026-05-18 20:35:13+0800: MoveNum: 17 HASH: DE0850E61616E56C4B60803933AE4FBC
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . O . . . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . @ . .
+ 7 . . . . . . . . . . . . . . . X3O2. .
+ 6 . . . . . . . . . . . . . . . . X O .
+ 5 . . . . . . . . . . . . . . . . X O .
+ 4 . . . O . . . . . . . . . . . X O . .
+ 3 . . . . . X . . . . . . . . . X O . .
+ 2 . . . . . . . . . . . . . . . X1X O .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Time taken: 0.680661
+Root visits: 85
+New playouts: 85
+NN rows: 85
+NN batches: 29
+NN avg batch size: 2.93103
+PV: R8 L4 C6 C17 D17 C16
+Tree:
+: T  87.25c W  83.76c S   3.45c (+11.1 L  +7.8) N      85  --  R8 L4 C6 C17 D17 C16
+---White(^)---
+R8  : T  90.49c W  86.34c S   4.01c (+11.7 L  +8.3) LCB   88.41c P 76.87% WF  38.4 PSV      38 N      38  --  R8 L4 C6 C17 D17 C16
+Q8  : T  87.10c W  83.97c S   3.26c (+10.9 L  +7.7) LCB   84.29c P 21.88% WF  20.8 PSV       8 N      21  --  Q8 R8 S7 P7 Q9 K4 Q5
+J3  : T  70.52c W  70.13c S   0.79c ( +8.2 L  +5.2) LCB   -3.30c P  0.03% WF   0.9 PSV       0 N       3  --  J3 R8 S7
+K4  : T  70.31c W  69.89c S   0.86c ( +8.2 L  +5.2) LCB  -78.63c P  0.08% WF   0.6 PSV       0 N       2  --  K4 R8
+L4  : T  68.90c W  68.13c S   0.77c ( +8.2 L  +5.1) LCB -281.10c P  0.04% WF   0.3 PSV       0 N       1  --  L4
+K3  : T  67.11c W  66.65c S   0.45c ( +7.8 L  +4.9) LCB -282.89c P  0.03% WF   0.3 PSV       0 N       1  --  K3
+H3  : T  60.49c W  60.91c S  -0.42c ( +6.9 L  +4.0) LCB -289.51c P  0.03% WF   0.2 PSV       0 N       1  --  H3
+M4  : T  62.15c W  61.93c S   0.22c ( +7.5 L  +4.4) LCB -287.85c P  0.03% WF   0.2 PSV       0 N       1  --  M4
+C6  : T  66.93c W  66.73c S   0.20c ( +7.5 L  +4.8) LCB -283.07c P  0.02% WF   0.3 PSV       0 N       1  --  C6
+M3  : T  66.89c W  65.98c S   0.91c ( +8.3 L  +5.0) LCB -283.11c P  0.02% WF   0.2 PSV       0 N       1  --  M3
+
+2026-05-18 20:35:13+0800: = R8
+2026-05-18 20:35:13+0800: Controller: quit
+2026-05-18 20:35:13+0800: Quit requested by controller
+2026-05-18 20:35:13+0800: = 
+2026-05-18 20:35:13+0800: GPU -1 finishing, processed 85 rows 29 batches
+2026-05-18 20:35:13+0800: All cleaned up, quitting

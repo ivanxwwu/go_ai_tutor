@@ -1,0 +1,11 @@
+(;GM[1]FF[4]CA[UTF-8]AP[GoAITutorDemo:joseki]SZ[19]RU[Chinese]KM[7.5]GN[星位点三三复盘-挡角方向]PB[Black]PW[White]C[主题：同一个点三三，根据全局选择挡角方向。这个文件用于复盘比较两个方向。]
+;B[pd]C[黑星位。]
+;W[qc]C[白点三三。]
+(;B[qd]C[黑挡上边，右边取势。]
+;W[pc]C[白扳。]
+;B[od]C[黑长。]
+;W[re]C[白爬。])
+(;B[pc]C[黑挡左边，上边取势。]
+;W[qd]C[白扳。]
+;B[qe]C[黑长。]
+;W[oc]C[白爬。]))

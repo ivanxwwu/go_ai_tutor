@@ -1,0 +1,12 @@
+(;GM[1]FF[4]CA[UTF-8]AP[GoAITutorDemo:joseki]SZ[19]RU[Chinese]KM[7.5]GN[小目-低挂-一间夹]PB[Black]PW[White]C[主题：小目低挂后一间夹。学习重点：夹击方向、白棋就地安定或腾挪。]
+;B[pc]C[黑小目。]
+;W[nc]C[白低挂。]
+(;B[lc]C[黑一间夹，直接攻击挂角一子。]
+;W[qc]C[白靠角求活。]
+;B[qd]C[黑扳住。]
+;W[pd]C[白粘。]
+;B[oc]C[黑补角，白棋可在外侧处理。])
+(;B[mc]C[黑较近夹击，攻击更强。]
+;W[nd]C[白跳出，保持轻灵。]
+;B[oc]C[黑压迫。]
+;W[me]C[白向中央发展。]))

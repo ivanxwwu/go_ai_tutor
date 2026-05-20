@@ -1,0 +1,144 @@
+2026-05-20 12:26:29+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 12:26:29+0800: Analysis Engine starting...
+2026-05-20 12:26:29+0800: KataGo v1.16.4
+2026-05-20 12:26:29+0800: nnRandSeed0 = 11599594407478753238
+2026-05-20 12:26:29+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 12:26:29+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:03:40+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 13:03:40+0800: Analysis Engine starting...
+2026-05-20 13:03:40+0800: KataGo v1.16.4
+2026-05-20 13:03:40+0800: nnRandSeed0 = 7430945039324347957
+2026-05-20 13:03:40+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:03:40+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:07:20+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 13:07:20+0800: Analysis Engine starting...
+2026-05-20 13:07:20+0800: KataGo v1.16.4
+2026-05-20 13:07:20+0800: nnRandSeed0 = 65197554025809832
+2026-05-20 13:07:20+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:07:20+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:07:21+0800: Loaded config /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/_runtime_config/katago-analysis-20260520.cfg
+2026-05-20 13:07:21+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:07:21+0800: Analyzing up to 2 positions at a time in parallel
+2026-05-20 13:07:21+0800: Started, ready to begin handling requests
+2026-05-20 13:16:36+0800: /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:16:36+0800: NN rows: 98
+2026-05-20 13:16:36+0800: NN batches: 21
+2026-05-20 13:16:36+0800: NN avg batch size: 4.66667
+2026-05-20 13:16:36+0800: GPU -1 finishing, processed 98 rows 21 batches
+2026-05-20 13:16:36+0800: All cleaned up, quitting
+2026-05-20 13:16:39+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 13:16:39+0800: Analysis Engine starting...
+2026-05-20 13:16:39+0800: KataGo v1.16.4
+2026-05-20 13:16:39+0800: nnRandSeed0 = 815413448566786261
+2026-05-20 13:16:39+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:16:39+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:16:40+0800: Loaded config /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/_runtime_config/katago-analysis-20260520.cfg
+2026-05-20 13:16:40+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:16:40+0800: Analyzing up to 2 positions at a time in parallel
+2026-05-20 13:16:40+0800: Started, ready to begin handling requests
+2026-05-20 13:19:33+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 13:19:33+0800: Analysis Engine starting...
+2026-05-20 13:19:33+0800: KataGo v1.16.4
+2026-05-20 13:19:33+0800: nnRandSeed0 = 15802034340986113547
+2026-05-20 13:19:33+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:19:33+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:19:34+0800: Loaded config /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/_runtime_config/katago-analysis-20260520.cfg
+2026-05-20 13:19:34+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:19:34+0800: Analyzing up to 2 positions at a time in parallel
+2026-05-20 13:19:34+0800: Started, ready to begin handling requests
+2026-05-20 13:22:05+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 13:22:05+0800: Analysis Engine starting...
+2026-05-20 13:22:05+0800: KataGo v1.16.4
+2026-05-20 13:22:05+0800: nnRandSeed0 = 8605861739192904186
+2026-05-20 13:22:05+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:22:05+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:22:06+0800: Loaded config /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/_runtime_config/katago-analysis-20260520.cfg
+2026-05-20 13:22:06+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:22:06+0800: Analyzing up to 2 positions at a time in parallel
+2026-05-20 13:22:06+0800: Started, ready to begin handling requests
+2026-05-20 13:24:03+0800: /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:24:03+0800: NN rows: 89
+2026-05-20 13:24:03+0800: NN batches: 19
+2026-05-20 13:24:03+0800: NN avg batch size: 4.68421
+2026-05-20 13:24:03+0800: GPU -1 finishing, processed 89 rows 19 batches
+2026-05-20 13:24:03+0800: All cleaned up, quitting
+2026-05-20 13:25:58+0800: Running with following config:
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/katago-analysis-20260520.log
+maxVisits = 500
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 64
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 2
+numSearchThreads = 16
+reportAnalysisWinratesAs = BLACK
+
+2026-05-20 13:25:58+0800: Analysis Engine starting...
+2026-05-20 13:25:58+0800: KataGo v1.16.4
+2026-05-20 13:25:58+0800: nnRandSeed0 = 11639002645124889348
+2026-05-20 13:25:58+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:25:58+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards
+2026-05-20 13:25:59+0800: Loaded config /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/analysis_logs/_runtime_config/katago-analysis-20260520.cfg
+2026-05-20 13:25:59+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-20 13:25:59+0800: Analyzing up to 2 positions at a time in parallel
+2026-05-20 13:25:59+0800: Started, ready to begin handling requests

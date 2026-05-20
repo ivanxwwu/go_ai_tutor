@@ -1,0 +1,117 @@
+2026-05-18 20:33:58+0800: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 500
+numSearchThreads = 6
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-05-18 20:33:58+0800: GTP Engine starting...
+2026-05-18 20:33:58+0800: KataGo v1.16.4
+2026-05-18 20:33:58+0800: Using TrompTaylor rules initially, unless GTP/GUI overrides this
+2026-05-18 20:33:58+0800: Using 6 CPU thread(s) for search
+2026-05-18 20:33:58+0800: nnRandSeed0 = 9364468182361520392
+2026-05-18 20:33:58+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-18 20:33:58+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-18 20:33:59+0800: Loaded neural net with nnXLen 19 nnYLen 19
+2026-05-18 20:33:59+0800: Initializing board with boardXSize 19 boardYSize 19
+2026-05-18 20:33:59+0800: Loaded config /opt/homebrew/opt/katago/share/katago/configs/gtp_example.cfg
+2026-05-18 20:33:59+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-18 20:33:59+0800: Model name: g170-b40c256x2-s5095420928-d1229425124
+2026-05-18 20:33:59+0800: GTP ready, beginning main protocol loop
+2026-05-18 20:33:59+0800: Controller: boardsize 19
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: clear_board
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: kata-set-rules chinese
+2026-05-18 20:33:59+0800: Changed rules to Chinese
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: komi 7.5
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: kata-set-param maxVisits 80
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play B Q4
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play W D16
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play B Q16
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play W D4
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play B F3
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play W R3
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play B Q3
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play W R4
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play B R5
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play W S5
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: play B S6
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: Controller: genmove W
+2026-05-18 20:33:59+0800: MoveNum: 11 HASH: C9DA30C6EDECD68B5DB3744251BD621D
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . . . . . . . . . . . . . . .
+16 . . . O . . . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . . . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . . . . . . .
+12 . . . . . . . . . . . . . . . . . . .
+11 . . . . . . . . . . . . . . . . . . .
+10 . . . . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . . . . .
+ 8 . . . . . . . . . . . . . . . . . . .
+ 7 . . . . . . . . . . . . . . . . . . .
+ 6 . . . . . . . . . . . . . . . . @ X3.
+ 5 . . . . . . . . . . . . . . . . X1O2.
+ 4 . . . O . . . . . . . . . . . X O . .
+ 3 . . . . . X . . . . . . . . . X O . .
+ 2 . . . . . . . . . . . . . . . . . . .
+ 1 . . . . . . . . . . . . . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Time taken: 0.681724
+Root visits: 85
+New playouts: 85
+NN rows: 85
+NN batches: 29
+NN avg batch size: 2.93103
+PV: R6 Q5 S7 S4 T6 S3 R17 Q17 R16 Q15 S14 C6
+Tree:
+: T  26.37c W  25.87c S   0.67c ( +2.1 L  +1.1) N      85  --  R6 Q5 S7 S4 T6 S3 R17
+---White(^)---
+R6  : T  27.40c W  26.81c S   0.77c ( +2.2 L  +1.2) LCB   22.92c P 99.78% WF  30.4 PSV      30 N      45  --  R6 Q5 S7 S4 T6 S3 R17 Q17
+Q2  : T  -3.30c W  -1.12c S  -2.18c ( -1.0 L  -0.5) LCB -353.30c P  0.02% WF   0.1 PSV       0 N       1  --  Q2
+E3  : T -26.64c W -22.64c S  -4.00c ( -3.1 L  -2.1) LCB -376.64c P  0.01% WF   0.0 PSV       0 N       1  --  E3
+R16 : T -17.41c W -14.31c S  -3.09c ( -2.0 L  -1.4) LCB -367.41c P  0.01% WF   0.1 PSV       0 N       1  --  R16
+P2  : T -21.94c W -18.16c S  -3.78c ( -2.8 L  -1.6) LCB -371.94c P  0.00% WF   0.0 PSV       0 N       1  --  P2
+Q17 : T -26.08c W -22.06c S  -4.02c ( -3.1 L  -2.2) LCB -376.08c P  0.00% WF   0.0 PSV       0 N       1  --  Q17
+P16 : T -30.92c W -26.56c S  -4.35c ( -3.5 L  -2.7) LCB -380.92c P  0.00% WF   0.0 PSV       0 N       1  --  P16
+Q15 : T -26.31c W -22.33c S  -3.99c ( -3.1 L  -2.3) LCB -376.31c P  0.00% WF   0.0 PSV       0 N       1  --  Q15
+R17 : T -24.99c W -20.97c S  -4.02c ( -3.1 L  -2.0) LCB -374.99c P  0.00% WF   0.0 PSV       0 N       1  --  R17
+F4  : T -25.78c W -21.91c S  -3.87c ( -2.9 L  -2.2) LCB -375.78c P  0.00% WF   0.0 PSV       0 N       1  --  F4
+
+2026-05-18 20:33:59+0800: = R6
+2026-05-18 20:33:59+0800: Controller: quit
+2026-05-18 20:33:59+0800: Quit requested by controller
+2026-05-18 20:33:59+0800: = 
+2026-05-18 20:33:59+0800: GPU -1 finishing, processed 85 rows 29 batches
+2026-05-18 20:33:59+0800: All cleaned up, quitting

@@ -1,0 +1,18 @@
+2026-05-19 01:03:15+0800: Running with following config:
+logDir = analysis_logs
+maxVisits = 1
+nnCacheSizePowerOfTwo = 23
+nnMaxBatchSize = 1
+nnMutexPoolSizePowerOfTwo = 17
+nnRandomize = true
+numAnalysisThreads = 1
+numSearchThreads = 1
+reportAnalysisWinratesAs = BLACK
+useFP16 = false
+useNHWC = false
+
+2026-05-19 01:03:15+0800: Analysis Engine starting...
+2026-05-19 01:03:15+0800: KataGo v1.16.4
+2026-05-19 01:03:15+0800: nnRandSeed0 = 16321926268909161366
+2026-05-19 01:03:15+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 false useNHWC false
+2026-05-19 01:03:15+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards

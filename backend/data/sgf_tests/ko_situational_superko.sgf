@@ -1,0 +1,6 @@
+(;GM[1]FF[4]CA[UTF-8]AP[GoAITutorDemo:ko-ready]SZ[19]RU[Chinese]KO[situational_superko]KM[7.5]PB[Black]PW[White]AB[ca][bb]AW[ba][ab]C[Ready position for situational superko. Import this SGF, go to the last move, then let White click B19. The click repeats an earlier board plus next-player state.]
+;B[]
+;W[]
+;B[aa]C[Black captures one white stone at B19.]
+;W[]C[White passes instead of immediate recapture.]
+;B[]C[Black passes. Simple ko window is gone. Next tester action: White clicks B19, which should be rejected as situational superko.])

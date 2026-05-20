@@ -1,0 +1,30 @@
+{
+  "version": "0.1.0",
+  "description": "Go AI Tutor demo joseki SGF library. active files are grouped by joseki family and study theme.",
+  "categories": [
+    {
+      "id": "xiaomu_komoku",
+      "title": "小目相关定式",
+      "path": "01_xiaomu_komoku",
+      "themes": ["低挂", "高挂", "夹击", "飞压冲断", "退让避战"]
+    },
+    {
+      "id": "xingwei_hoshi",
+      "title": "星位相关定式",
+      "path": "02_xingwei_hoshi",
+      "themes": ["三三侵入", "挂角夹击", "靠压", "现代简明定式"]
+    },
+    {
+      "id": "sansan",
+      "title": "三三相关定式",
+      "path": "03_sansan",
+      "themes": ["点三三", "挡角方向", "外势与实地"]
+    },
+    {
+      "id": "gaomu_mokuhazushi",
+      "title": "高目与目外相关定式",
+      "path": "04_gaomu_mokuhazushi",
+      "themes": ["高目", "目外", "压迫", "转换"]
+    }
+  ]
+}

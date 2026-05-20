@@ -1,0 +1,14 @@
+(;GM[1]FF[4]CA[UTF-8]AP[GoAITutorDemo:joseki]SZ[19]RU[Chinese]KM[7.5]GN[星位-点三三-现代简明]PB[Black]PW[White]C[主题：星位被点三三后的现代简明变化。学习重点：黑取外势，白取角地，挡的方向取决于全局。]
+;B[pd]C[黑星位。]
+;W[qc]C[白点三三，抢角地。]
+(;B[qd]C[黑从上方挡，重视右边外势。]
+;W[pc]C[白扳住。]
+;B[od]C[黑长。]
+;W[re]C[白爬。]
+;B[qe]C[黑压住。]
+;W[rd]C[白角部安定。])
+(;B[pc]C[黑从左侧挡，重视上边外势。]
+;W[qd]C[白扳。]
+;B[qe]C[黑长。]
+;W[oc]C[白爬。]
+;B[od]C[黑压住。]))

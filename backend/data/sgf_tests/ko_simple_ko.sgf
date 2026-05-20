@@ -1,0 +1,4 @@
+(;GM[1]FF[4]CA[UTF-8]AP[GoAITutorDemo:ko-ready]SZ[19]RU[Chinese]KO[simple_ko]KM[7.5]PB[Black]PW[White]AB[ca][bb]AW[ba][ab]C[Ready position for simple ko. Import this SGF, go to the last move, then let White click B19 to trigger simple ko.]
+;B[]
+;W[]
+;B[aa]C[Black captures one white stone at B19. Next legal tester action: White clicks B19, which should be rejected as simple ko.])

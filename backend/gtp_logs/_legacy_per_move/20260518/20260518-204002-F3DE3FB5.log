@@ -1,0 +1,236 @@
+2026-05-18 20:40:02+0800: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = gtp_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 500
+numSearchThreads = 6
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-05-18 20:40:02+0800: GTP Engine starting...
+2026-05-18 20:40:02+0800: KataGo v1.16.4
+2026-05-18 20:40:02+0800: Using TrompTaylor rules initially, unless GTP/GUI overrides this
+2026-05-18 20:40:02+0800: Using 6 CPU thread(s) for search
+2026-05-18 20:40:02+0800: nnRandSeed0 = 9522361269827418412
+2026-05-18 20:40:02+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-18 20:40:02+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-18 20:40:03+0800: Loaded neural net with nnXLen 19 nnYLen 19
+2026-05-18 20:40:03+0800: Initializing board with boardXSize 19 boardYSize 19
+2026-05-18 20:40:03+0800: Loaded config /opt/homebrew/opt/katago/share/katago/configs/gtp_example.cfg
+2026-05-18 20:40:03+0800: Loaded model /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz
+2026-05-18 20:40:03+0800: Model name: g170-b40c256x2-s5095420928-d1229425124
+2026-05-18 20:40:03+0800: GTP ready, beginning main protocol loop
+2026-05-18 20:40:03+0800: Controller: boardsize 19
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: clear_board
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: kata-set-rules chinese
+2026-05-18 20:40:03+0800: Changed rules to Chinese
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: komi 7.5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: kata-set-param maxVisits 80
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W D16
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q16
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W D4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B F3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W R3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W R4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B R6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W S6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B R5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W S5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B R2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W S2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W R7
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q7
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W R8
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q8
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W Q9
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B C14
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W N3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B M4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W Q5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B Q6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W P5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B O6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W O5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B N5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W O4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B N4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W O2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B M3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W M2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B L2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W N6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B M1
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W N2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B K3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W O7
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B P6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W P8
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B P4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W P7
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B L12
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W F17
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B O13
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W C7
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B F11
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W H3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B H4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W J4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B J3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W G4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B H5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W G3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B F4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W G5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B F5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W F6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B G6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W H6
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B J5
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W G7
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B G2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W H2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B F2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W D3
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B J2
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play W H1
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: play B K4
+2026-05-18 20:40:03+0800: = 
+2026-05-18 20:40:03+0800: Controller: genmove W
+2026-05-18 20:40:04+0800: MoveNum: 71 HASH: 884B4AFD8E5998F7930DE898EB7E22EB
+   A B C D E F G H J K L M N O P Q R S T
+19 . . . . . . . . . . . . . . . . . . .
+18 . . . . . . . . . . . . . . . . . . .
+17 . . . . . O . . . . . . . . . . . . .
+16 . . . O . . . . . . . . . . . X . . .
+15 . . . . . . . . . . . . . . . . . . .
+14 . . X . . . . . . . . . . . . . . . .
+13 . . . . . . . . . . . . . X . . . . .
+12 . . . . . . . . . . X . . . . . . . .
+11 . . . . . X . . . . . . . . . . . . .
+10 . . @ . . . . . . . . . . . . . . . .
+ 9 . . . . . . . . . . . . . . . O . . .
+ 8 . . . . . . . . . . . . . . O . O . .
+ 7 . . O . . . O . . . . . . O O . O . .
+ 6 . . . . . O . O . . . . O . . . . O .
+ 5 . . . . . X O X X . . . X O O O . O .
+ 4 . . . O . X O X . X3. X X O X X O . .
+ 3 . . . O . X O O X X . X O . . X O . .
+ 2 . . . . . X X O X1. X O O O . X X O .
+ 1 . . . . . . . O2. . . X . . . . . . .
+
+koSIMPLEscoreAREAtaxNONEsui0whbNfpok1komi7.5
+Time taken: 0.694665
+Root visits: 85
+New playouts: 85
+NN rows: 85
+NN batches: 29
+NN avg batch size: 2.93103
+PV: C10 B5 C5 C2
+Tree:
+: T 118.73c W  99.99c S  18.54c (+86.8 L +84.1) N      85  --  C10 B5 C5 C2
+---White(^)---
+C10 : T 119.76c W  99.99c S  19.47c (+87.9 L +85.1) LCB  115.62c P 10.17% WF  14.1 PSV      20 N      14  --  C10 B5 C5 C2
+C15 : T 118.73c W  99.99c S  18.57c (+86.9 L +84.1) LCB  114.59c P 17.32% WF  14.0 PSV      14 N      14  --  C15 C5 D5 C6
+C11 : T 118.53c W  99.99c S  18.29c (+86.7 L +83.7) LCB  113.33c P  9.76% WF  12.0 PSV       8 N      12  --  C11 C9 D10 C5
+C12 : T 119.00c W  99.99c S  18.41c (+86.9 L +84.1) LCB  113.62c P  9.11% WF  12.0 PSV       8 N      12  --  C12 C5 D5 C6
+R14 : T 118.55c W  99.99c S  18.40c (+86.4 L +83.8) LCB  112.26c P  7.99% WF  11.0 PSV       6 N      11  --  R14 C5 D5 C6
+R17 : T 118.60c W  99.99c S  18.43c (+86.6 L +83.9) LCB  107.09c P  5.80% WF   8.0 PSV       4 N       8  --  R17 Q17 R16 R15
+D11 : T 118.21c W  99.99c S  18.74c (+87.3 L +84.4) LCB   90.46c P  4.24% WF   5.0 PSV       3 N       5  --  D11 C5 D5
+B15 : T 117.96c W  99.99c S  17.92c (+85.7 L +83.0) LCB   89.86c P  4.15% WF   5.0 PSV       3 N       5  --  B15 C5 E6
+Q17 : T 117.32c W  99.99c S  17.64c (+85.8 L +83.4) LCB   43.48c P  3.41% WF   3.0 PSV       2 N       3  --  Q17 R17
+
+2026-05-18 20:40:04+0800: = C10
+2026-05-18 20:40:04+0800: Controller: quit
+2026-05-18 20:40:04+0800: Quit requested by controller
+2026-05-18 20:40:04+0800: = 
+2026-05-18 20:40:04+0800: GPU -1 finishing, processed 85 rows 29 batches
+2026-05-18 20:40:04+0800: All cleaned up, quitting

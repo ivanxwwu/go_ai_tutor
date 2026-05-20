@@ -1,0 +1,28 @@
+2026-05-19 01:02:49+0800: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logDir = analysis_logs
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 5
+nnMaxBatchSize = 1
+numAnalysisThreads = 1
+numSearchThreads = 6
+ponderingEnabled = false
+reportAnalysisWinratesAs = BLACK
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-05-19 01:02:49+0800: Analysis Engine starting...
+2026-05-19 01:02:49+0800: KataGo v1.16.4
+2026-05-19 01:02:49+0800: nnRandSeed0 = 11180625628624353544
+2026-05-19 01:02:49+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-19 01:02:49+0800: Initializing neural net buffer to be size 19 * 19 allowing smaller boards

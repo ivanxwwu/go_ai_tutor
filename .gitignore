@@ -1,0 +1,10 @@
+backend/data/sessions.json
+backend/data/go_tutor.sqlite
+backend/data/go_tutor.sqlite-*
+backend/log/
+.pids/
+frontend/dist/
+frontend/node_modules/
+frontend/.vite/
+.env
+backend/.env

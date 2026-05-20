@@ -1,0 +1,54 @@
+2026-05-20 12:26:30+0800: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/gtp_logs/katago-20260520.log
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 500
+numSearchThreads = 6
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-05-20 12:26:30+0800: GTP Engine starting...
+2026-05-20 12:26:30+0800: KataGo v1.16.4
+2026-05-20 12:26:30+0800: Using TrompTaylor rules initially, unless GTP/GUI overrides this
+2026-05-20 12:26:30+0800: Using 6 CPU thread(s) for search
+2026-05-20 12:26:30+0800: nnRandSeed0 = 3889325993268113760
+2026-05-20 12:26:30+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 12:26:30+0800: Initializing neural net buffer to be size 19 * 19 exactly
+2026-05-20 13:03:41+0800: Running with following config:
+allowResignation = true
+lagBuffer = 1.0
+logAllGTPCommunication = true
+logFile = /Users/xiaowen.wu/pyworkspace/mypy/go_ai_tutor_demo/backend/gtp_logs/katago-20260520.log
+logSearchInfo = true
+logSearchInfoForChosenMove = false
+logToStderr = false
+maxTimePondering = 60.0
+maxVisits = 500
+numSearchThreads = 6
+ponderingEnabled = false
+resignConsecTurns = 3
+resignThreshold = -0.90
+rules = tromp-taylor
+searchFactorAfterOnePass = 0.50
+searchFactorAfterTwoPass = 0.25
+searchFactorWhenWinning = 0.40
+searchFactorWhenWinningThreshold = 0.95
+
+2026-05-20 13:03:41+0800: GTP Engine starting...
+2026-05-20 13:03:41+0800: KataGo v1.16.4
+2026-05-20 13:03:41+0800: Using TrompTaylor rules initially, unless GTP/GUI overrides this
+2026-05-20 13:03:41+0800: Using 6 CPU thread(s) for search
+2026-05-20 13:03:41+0800: nnRandSeed0 = 1502296192103091159
+2026-05-20 13:03:41+0800: After dedups: nnModelFile0 = /opt/homebrew/opt/katago/share/katago/g170-b40c256x2-s5095420928-d1229425124.bin.gz useFP16 auto useNHWC auto
+2026-05-20 13:03:41+0800: Initializing neural net buffer to be size 19 * 19 exactly
