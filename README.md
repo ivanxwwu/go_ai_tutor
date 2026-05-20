@@ -1,10 +1,5 @@
-# 围棋 AI 辅导 Demo
+# 围棋 AI 辅导
 
-一个先跑通前后端链路的小 demo：
-
-- 前端：React + Vite + Tailwind CSS + React Router
-- 后端：Flask API + SQLite
-- 当前 AI：固定文案 mock，保留 LangChain 接入位置
 
 ## 启动
 
